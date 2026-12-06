@@ -1,0 +1,39 @@
+# Cloud-Based Data Redundancy Removal System
+
+## About the Project
+
+This is my first project, developed as part of my CodeAlpha Cloud Computing Internship.
+
+I built this project using Python and Supabase. The main idea is to avoid duplicate student records and keep the cloud database organized.
+
+## Technologies Used
+- Python
+- Supabase
+- PostgreSQL
+- VS Code
+
+## What I Implemented
+
+- Connected Python to the Supabase cloud database.
+- Added student registration.
+- Checked whether an email already exists before registering a student.
+- Prevented duplicate records.
+- Added an option to view all students.
+- Added student search functionality.
+- Added an option to delete student records.
+- Included basic input validation.
+
+## How It Works
+
+When a new student is registered, the application checks the email against the existing records in the cloud database.
+
+If the email already exists, the registration is rejected as a duplicate. If it is unique and valid, the student details are added to Supabase.
+
+## What I Learned
+
+While building this project, I learned how to connect Python with a cloud database, work with Supabase, handle database operations, and identify duplicate records.
+
+This project gave me my first hands-on experience in cloud computing.
+
+## Developer
+Vemula Kajal
